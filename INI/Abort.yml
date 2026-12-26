@@ -3,6 +3,7 @@ message: Use '%s' instead of '%s'.
 level: error
 description: Tier 1 (error-level) terms should be replaced whenever encountered.
 ignorecase: true
+capitalize: true
 swap:
   abort: user-initiated termination|force quit|cancel|system-initiated termination|fail|close|end|halt|hard stop|stop
 action:

@@ -4,6 +4,7 @@ level: warning
 description: Tier 2 (warning-level) terms should be replaced whenever possible, barring
   major breaking changes.
 ignorecase: true
+capitalize: true
 swap:
   sanity[ -]check: confidence check|coherence check|test|verification
 action:

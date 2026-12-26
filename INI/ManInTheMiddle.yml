@@ -3,6 +3,7 @@ message: Use '%s' instead of '%s'.
 level: suggestion
 description: Tier 3 (suggestion-level) terms should be considered for replacement.
 ignorecase: true
+capitalize: true
 swap:
   man[ -]in[ -]the[ -]middle: adversary-in-the-middle|interceptor|intermediary
 action:

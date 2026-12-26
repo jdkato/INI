@@ -3,6 +3,7 @@ message: Use '%s' instead of '%s'.
 level: error
 description: Tier 1 (error-level) terms should be replaced whenever encountered.
 ignorecase: true
+capitalize: true
 swap:
   master/slave: control plane/control plane node|controller/doer|primary/replica|primary/secondary|leader/follower|parent/child
   master-slave: control plane-control plane node|controller-doer|primary-replica|primary-secondary|leader-follower|parent-child

@@ -39,6 +39,7 @@ def entry_to_rule(entry: dict) -> dict:
         "level": level,
         "description": make_description(entry["tier"], level),
         "ignorecase": True,
+        "capitalize": True,
         "swap": {entry["term"]: "|".join(entry["recommended_replacements"])},
         "action": {
             "name": "replace",

@@ -3,6 +3,7 @@ message: Use '%s' instead of '%s'.
 level: suggestion
 description: Tier 3 (suggestion-level) terms should be considered for replacement.
 ignorecase: true
+capitalize: true
 swap:
   segregate: segment|separate
   segregation: segmentation|separation
